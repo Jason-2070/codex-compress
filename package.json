@@ -1,0 +1,24 @@
+{
+  "name": "codex-compress",
+  "version": "0.1.0",
+  "description": "Local HTTP/SSE proxy for OpenAI Codex CLI (/v1/responses) with 90-turn auto-compression and seamless upstream session rollover.",
+  "type": "module",
+  "engines": {
+    "node": ">=24.0.0"
+  },
+  "main": "dist/cli.js",
+  "bin": {
+    "codex-compress": "dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "typecheck": "tsc --noEmit",
+    "test": "node --test test/*.test.ts",
+    "start": "node dist/cli.js start",
+    "cli": "node dist/cli.js"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "typescript": "^5.8.0"
+  }
+}
